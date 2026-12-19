@@ -1,3 +1,28 @@
 # meta
 
-Shared root namespace for Meta's platforms. It declares one empty namespace, `Meta`, that packages for Meta's APIs (`meta-graph`, `meta-threads`) extend.
+Class: standard.
+
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/meta", branch: "main")`
+- `.product(name: "Meta", package: "meta")`
+
+## Products
+
+- `Meta` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Meta
+
+- `Meta` (enum)
