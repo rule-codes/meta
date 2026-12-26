@@ -1,1 +1,1 @@
-@frozen public enum Meta {}
+public enum Meta {}
